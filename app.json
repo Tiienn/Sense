@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Sense",
+    "slug": "sense",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#fdfdfd"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sense.app",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Sense uses Face ID to securely authenticate you.",
+        "UIBackgroundModes": ["remote-notification"]
+      }
+    },
+    "android": {
+      "package": "com.sense.app",
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "RECEIVE_BOOT_COMPLETED",
+        "SCHEDULE_EXACT_ALARM"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#7033ff"
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow Sense to use Face ID for secure authentication."
+        }
+      ]
+    ],
+    "scheme": "sense",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
